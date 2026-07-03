@@ -1,0 +1,84 @@
+.donation-container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 60px 20px;
+    background-color: #ffffff;
+    position: relative;
+    max-width: 450px;
+    margin: 0 auto;
+}
+
+.donation-header {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+
+.ong-badge-donation {
+    background-color: #1298dd;
+    color: white;
+    font-size: 26px;
+    font-weight: 500;
+    padding: 6px 40px;
+    text-align: center;
+    width: 100%;
+    max-width: 320px;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+}
+
+.ong-logo-donation {
+    width: 100%;
+    max-width: 180px;
+    height: 180px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.ong-logo-donation img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+.donation-header h2 {
+    font-size: 32px;
+    color: #000000;
+    font-weight: 700;
+    text-align: center;
+}
+
+.donation-form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.btn-donation-submit {
+    width: 50%;
+    height: 50px;
+    background-color: #ffffff;
+    color: #1298dd;
+    border: 2px solid #1298dd;
+    border-radius: 15px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    margin: 20px auto 0 auto;
+    display: block;
+    letter-spacing: 0.5px;
+}
+
+.btn-donation-submit:hover {
+    background-color: #1298dd;
+    color: #ffffff;
+}

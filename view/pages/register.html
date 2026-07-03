@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vidas nas Guerras - Cadastro</title>
+    <link rel="stylesheet" href="../style/loginRegister.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <main class="auth-container">
+        <a href="./login.html" class="btn-back">&lt;</a>
+        
+        <form class="auth-form">
+            <div class="input-group">
+                <label>Insira seu Email:</label>
+                <input type="email" required>
+            </div>
+
+            <div class="input-group">
+                <label>Insira sua Senha:</label>
+                <input type="password" required>
+            </div>
+
+            <div class="input-group">
+                <label>Confirme sua senha:</label>
+                <input type="password" required>
+            </div>
+
+            <div class="input-group">
+                <label>Qual o seu país de origem?</label>
+                <input type="text" required>
+            </div>
+
+            <div class="input-group">
+                <label>Você é refugiado?</label>
+                <div class="select-wrapper">
+                    <select required>
+                        <option value="" disabled selected hidden></option>
+                        <option value="sim">Sim</option>
+                        <option value="nao">Não</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="checkbox-group">
+                <input type="checkbox" id="terms" required>
+                <label id="label-terms" for="terms">Li e aceito todos os <strong>Termos de serviço.</strong></label>
+            </div>
+
+            <button type="submit" class="btn-register-submit">Cadastre-se</button>
+            
+            <a href="./login.html" class="auth-toggle-link">Já tem uma conta?</a>
+        </form>
+    </main>
+
+</body>
+</html>
