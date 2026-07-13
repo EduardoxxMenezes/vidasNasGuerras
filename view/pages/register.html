@@ -9,31 +9,36 @@
 </head>
 <body>
 
-    <main class="auth-container">
+    <main class="registerMain">
         <a href="./login.html" class="btn-back">&lt;</a>
         
-        <form class="auth-form">
-            <div class="input-group">
+        <form class="registerForm" id="registration">
+
+              <div class="registerQuestion" id="name">
+                <label>Insira seu Nome completo:</label>
+                <input type="email" required>
+            </div>
+            <div class="registerQuestion" id="email">
                 <label>Insira seu Email:</label>
                 <input type="email" required>
             </div>
 
-            <div class="input-group">
+            <div class="registerQuestion" id="password">
                 <label>Insira sua Senha:</label>
                 <input type="password" required>
             </div>
 
-            <div class="input-group">
+            <div class="registerQuestion" id="passwordConfirm">
                 <label>Confirme sua senha:</label>
                 <input type="password" required>
             </div>
 
-            <div class="input-group">
+            <div class="registerQuestion" id="originCountry">
                 <label>Qual o seu país de origem?</label>
                 <input type="text" required>
             </div>
 
-            <div class="input-group">
+            <div class="registerQuestion" id="isRefugee">
                 <label>Você é refugiado?</label>
                 <div class="select-wrapper">
                     <select required>
@@ -49,11 +54,11 @@
                 <label id="label-terms" for="terms">Li e aceito todos os <strong>Termos de serviço.</strong></label>
             </div>
 
-            <button type="submit" class="btn-register-submit">Cadastre-se</button>
+            <button type="submit" class="submitButton" id="registerSubmit">Cadastre-se</button>
             
-            <a href="./login.html" class="auth-toggle-link">Já tem uma conta?</a>
+            <a href="./login.html" class="link">Já tem uma conta?</a>
         </form>
     </main>
-
+    <script src="../scripts/register.js"></script>
 </body>
 </html>

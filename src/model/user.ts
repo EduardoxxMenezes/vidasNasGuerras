@@ -18,6 +18,9 @@ export class User{
  
     @Column({type: "date"})
     userRegister!: Date;
+
+    @Column({type: "varchar", length: 255, nullable: false})
+    originCountry: string;
  
     @Column({type: "varchar", length: 255, nullable: false})
     userPassword: string;
@@ -34,16 +37,18 @@ export class User{
         userName: string,
         userEmail: string,
         userPassword: string,
-        userIsRefugee: boolean
+        userIsRefugee: boolean,
+        originCountry: string
  
     ){
         this.userName = userName;
         this.userEmail = userEmail;
         this.userIsRefugee = userIsRefugee;
         this.userPassword = userPassword;
+        this.originCountry = originCountry;
         this.resetPasswordToken = null;
         this.resetPasswordExpires = null;
-    } // negocio para o front{ nome, email, isRefugee, senha} -- tirar dps
+    } 
  
     @BeforeInsert()
     async hashPasswordBeforeInsert(){

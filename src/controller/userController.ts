@@ -18,7 +18,7 @@ const repo = new userRepository();
 export class UserController {
   async register(req: Request, res: Response) {
     try {
-      const { name, email, password, isRefugee } = req.body;
+      const { name, email, password, originCountry, isRefugee } = req.body;
 
       const existing = await repo.findUserByEmail(email);
 
@@ -27,7 +27,7 @@ export class UserController {
         return;
       }
 
-      const user = await repo.createUser(name, email, password, isRefugee);
+      const user = await repo.createUser(name, email, password, originCountry, isRefugee);
       if (!user) {
         res.status(500).json({ message: "Ocorreu um erro." });
         return;

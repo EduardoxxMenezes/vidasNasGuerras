@@ -4,8 +4,8 @@ import { User } from "../model/user"
 export class userRepository{
     private repositoryUser = AppDataSource.getRepository(User);
  
-    async createUser(name: string, email: string, isRefugee: boolean, password: string){
-         const newUser = new User(name, email, password, isRefugee);
+    async createUser(name: string, email: string, isRefugee: boolean, originCountry: string, password: string){
+         const newUser = new User(name, email, password, isRefugee, originCountry,);
  
          return await this.repositoryUser.save(newUser)
     }

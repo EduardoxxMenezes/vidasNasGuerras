@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vidas nas Guerras - Editar Perfil</title>
+    <link rel="stylesheet" href="../style/editUser.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <main class="edit-container">
+        <div class="edit-card">
+            <a href="index.html" class="btn-edit-back">&lt; Voltar</a>
+            
+            <h2 class="edit-title">Editar seu Perfil</h2>
+            
+            <form class="edit-form">
+                <div class="input-group">
+                    <label>E-mail institucional ou pessoal</label>
+                    <input type="email" value="usuario@email.com" required>
+                </div>
+
+                <div class="edit-row">
+                    <div class="input-group">
+                        <label>País de origem</label>
+                        <input type="text" value="Síria" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Você é refugiado?</label>
+                        <div class="select-wrapper">
+                            <select required>
+                                <option value="sim" selected>Sim</option>
+                                <option value="nao">Não</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="edit-divider"></div>
+
+                <div class="input-group">
+                    <label>Senha atual (para confirmar alterações)</label>
+                    <input type="password" placeholder="••••••••" required>
+                </div>
+
+                <div class="edit-row">
+                    <div class="input-group">
+                        <label>Nova senha</label>
+                        <input type="password" placeholder="Deixe em branco para não alterar">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Confirmar nova senha</label>
+                        <input type="password" placeholder="Repita a nova senha">
+                    </div>
+                </div>
+
+                <div class="edit-row actions-row">
+                    <button type="submit" class="btn-update-profile">Atualizar Dados</button>
+                    <button type="button" id="btn-open-delete" class="btn-delete-account">Deletar Conta</button>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <div id="delete-modal" class="modal-overlay">
+        <div class="modal-card">
+            <h3>Excluir Conta Permanentemente?</h3>
+            <p>Essa ação não poderá ser desfeita. Todos os seus dados e relatos associados serão apagados definitivamente do sistema.</p>
+            <div class="modal-actions">
+                <button type="button" id="btn-confirm-delete" class="btn-modal-danger">Sim, deletar conta</button>
+                <button type="button" id="btn-close-delete" class="btn-modal-cancel">Cancelar</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="./view/style/editar.js"></script>
+</body>
+</html>

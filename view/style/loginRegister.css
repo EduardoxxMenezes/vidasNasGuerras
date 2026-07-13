@@ -1,4 +1,4 @@
-.auth-container {
+.registerMain {
     min-height: 100vh;
     display: flex;
     flex-direction: column;
@@ -22,7 +22,7 @@
     line-height: 1;
 }
 
-.auth-form {
+.registerQuestion {
     width: 100%;
     display: flex;
     flex-direction: column;
@@ -159,7 +159,7 @@
     display: block;
 }
 
-.auth-toggle-link {
+.link {
     font-size: 16px;
     color: #1298dd;
     text-decoration: none;
@@ -168,7 +168,7 @@
     display: block;
 }
 
-.auth-toggle-link:hover {
+.link:hover {
     text-decoration: underline;
 }
 
